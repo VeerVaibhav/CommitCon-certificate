@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CommitCon — Certificate Download Portal</title>
+  <meta name="description" content="Search by name or email to preview and download your official CommitCon 24-Hour Hackathon Certificate of Participation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-bottom" aria-hidden="true"></div>
+  <div class="frame-border" aria-hidden="true"></div>
+
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">Student Career Committee Presents</p>
+      <div class="brand-row">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <h1 class="brand-title">Commit<span class="brand-accent">Con</span></h1>
+      </div>
+      <div class="subtitle-rule">
+        <span></span>
+        <p>A 24-Hour Hackathon</p>
+        <span></span>
+      </div>
+      <h2 class="portal-heading">Certificate Download Portal</h2>
+      <p class="portal-copy">
+        Enter your registered name or email address to preview and download your official high-resolution Certificate of Participation.
+      </p>
+    </header>
+
+    <section class="search-section" aria-label="Search certificates">
+      <form id="searchForm" class="search-bar" autocomplete="off" novalidate>
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Search by full name or email (e.g. Aarav or aarav@gmail.com)"
+          aria-label="Search by name or email"
+          autofocus
+        />
+        <button id="clearBtn" type="button" class="clear-btn hidden" aria-label="Clear search">&times;</button>
+        <button type="submit" class="search-submit">Find</button>
+      </form>
+      <div class="search-meta">
+        <span id="statusText">207 verified participants indexed</span>
+        <span class="dot" aria-hidden="true">&bull;</span>
+        <span>Full-resolution PNG (1988 &times; 1321)</span>
+      </div>
+    </section>
+
+    <section id="resultsSection" class="results-section" aria-live="polite">
+      <div id="resultsHeader" class="results-header hidden">
+        <p id="resultsCount" class="results-count"></p>
+      </div>
+
+      <div id="welcomeState" class="welcome-card">
+        <div class="welcome-preview">
+          <img src="./assets/certificate_template.png" alt="CommitCon Certificate of Participation template preview" />
+          <div class="welcome-overlay">
+            <span>Search above to generate your personalized certificate</span>
+          </div>
+        </div>
+        <div class="welcome-steps">
+          <div class="step">
+            <span class="step-num">01</span>
+            <div>
+              <h3>Search</h3>
+              <p>Type your name or the email used during registration.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <div>
+              <h3>Preview</h3>
+              <p>Verify your name on the official CommitCon certificate.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <div>
+              <h3>Download</h3>
+              <p>Save the crisp full-resolution PNG ready for LinkedIn or print.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-icon" aria-hidden="true">&#128269;</div>
+        <h3>No matching certificate found</h3>
+        <p>
+          Try searching with just your first name, checking spelling, or using your registered email.
+          If your email had a typo during registration, search by your name instead.
+        </p>
+      </div>
+
+      <div id="hintState" class="empty-state hidden">
+        <h3>Keep typing to narrow results</h3>
+        <p>Enter at least 2 characters of your name or email address.</p>
+      </div>
+
+      <div id="resultsGrid" class="results-grid"></div>
+
+      <div id="loadMoreWrap" class="load-more-wrap hidden">
+        <button id="loadMoreBtn" type="button" class="btn btn-secondary">Show More Results</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Student Career Committee &middot; CommitCon 24-Hour Hackathon</p>
+      <p class="footer-note">Certificates are generated directly in your browser using the official CommitCon template.</p>
+    </footer>
+  </main>
+
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Certificate fullscreen preview">
+    <div class="lightbox-backdrop" data-close="true"></div>
+    <div class="lightbox-content">
+      <button id="lightboxClose" type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
+      <img id="lightboxImage" src="" alt="Certificate preview" />
+      <div class="lightbox-actions">
+        <span id="lightboxCaption"></span>
+        <button id="lightboxDownload" type="button" class="btn btn-primary">Download PNG</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="./participants.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
