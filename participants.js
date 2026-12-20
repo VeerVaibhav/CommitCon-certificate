@@ -501,7 +501,7 @@ window.COMMITCON_PARTICIPANTS = [
     "email": "ritikparida16@gmail.com"
   },
   {
-    "name": "Ansh Deep Rai",
+    "name": "Ansh Deep Raj",
     "email": "rajansh96081@gmail.com"
   },
   {
