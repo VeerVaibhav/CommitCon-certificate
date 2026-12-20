@@ -1,14 +1,14 @@
 (() => {
   "use strict";
 
-  // Exact rendering constants matching app_core.py for the 1988x1321 CommitCon template
-  const TEMPLATE_WIDTH = 1988;
-  const TEMPLATE_HEIGHT = 1321;
+  // Exact rendering constants matching app_core.py for the 2008x1310 CommitCon template
+  const TEMPLATE_WIDTH = 2008;
+  const TEMPLATE_HEIGHT = 1310;
   const PREVIEW_SCALE = 0.5;
-  const NAME_CENTER_X = 1000;
-  const NAME_CENTER_Y = 738;
+  const NAME_CENTER_X = 1005;
+  const NAME_CENTER_Y = 696;
   const NAME_MAX_WIDTH = 1240;
-  const DEFAULT_FONT_SIZE = 106;
+  const DEFAULT_FONT_SIZE = 102;
   const MIN_FONT_SIZE = 32;
   const NAME_TEXT_COLOR = "#FFFFFF";
   const FONT_FAMILY = "ArianaVioleta";

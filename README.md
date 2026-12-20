@@ -1,14 +1,14 @@
 # CommitCon Certificate Download Portal
 
-A standalone static website where participants can search by **name** or **email** and download their official `1988x1321` PNG CommitCon Certificate of Participation.
+A standalone static website where participants can search by **name** or **email** and download their official `2008x1310` PNG CommitCon Certificate of Participation.
 
 All 207 participant names and emails are hardcoded in `participants.js`.
 
 ## Features
 
 - Instant case-insensitive search by **full name, partial name, or email**
-- Client-side `<canvas>` rendering using the official `certificate_template.png` (`1988x1321`) and `arial.ttf` (`Ariana Violeta`) font
-- Centered auto-sized names (`106px` -> `32px`, max width `1240px`) at `(1000, 738)`
+- Client-side `<canvas>` rendering using the official `certificate_template.png` (`2008x1310`) and `arial.ttf` (`Ariana Violeta`) font
+- Centered auto-sized names (`102px` -> `32px`, max width `1240px`) at `(1005, 696)`
 - Fullscreen preview modal and full-resolution PNG download (`<Name>_certificate.png`)
 - Masked email display on partial-name searches (full email shown on exact match)
 - Deep link support via `?q=<name-or-email>`
