@@ -12,8 +12,8 @@
   const MIN_FONT_SIZE = 32;
   const NAME_TEXT_COLOR = "#FFFFFF";
   const FONT_FAMILY = "ArianaVioleta";
-  const TEMPLATE_URL = "./assets/certificate_template.png";
-  const FONT_URL = "./assets/arial.ttf";
+  const TEMPLATE_URL = "./assets/certificate_template.png?v=20261223";
+  const FONT_URL = "./assets/arial.ttf?v=20261223";
   const PAGE_SIZE = 12;
 
   const participants = Array.isArray(window.COMMITCON_PARTICIPANTS)
